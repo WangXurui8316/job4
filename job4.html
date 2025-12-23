@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>轻音乐阅读夜 · Soft Music Reading</title>
+    <style>
+        .page {
+            display: inline-block;
+            background-color: #FFE6EE; /* 樱花粉（学号末位4要求） */
+            box-shadow: 0 0 30px rgba(80, 58, 35, 0.25);
+            text-align: left;
+            max-width: 720px;
+        }
+        /* 并集选择器（必须包含） */
+        h1, h2, h3, h4, h5, h6 {
+            font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+            color: #663344;
+            margin: 18px 22px;
+            letter-spacing: 0.5px;
+        }
+        /* ID选择器（强调样式） */
+        p#intro {
+            font-size: 1.2em;
+            font-weight: bold;
+            color: #D92B5A;
+            margin: 15px 22px;
+            padding: 8px;
+            border-left: 3px solid #D92B5A;
+        }
+        /* 伪元素（必须包含） */
+        p::first-letter {
+            font-size: 1.8em;
+            color: #D92B5A;
+            float: left;
+            margin-right: 8px;
+            font-family: "Times New Roman", serif;
+        }
+        div::first-line {
+            line-height: 1.9;
+            font-weight: 500;
+            color: #4A2647;
+        }
+        /* 链接伪类（必须包含） */
+        a:link {
+            color: #8A4FFF;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        a:visited {
+            color: #6A2CD5;
+        }
+        a:hover {
+            color: #FF6B9E;
+            text-decoration: underline;
+            transform: translateX(3px);
+        }
+        a:active {
+            color: #FF3366;
+            text-decoration: none;
+        }
+        /* 带类名的链接（必须包含） */
+        a.red {
+            color: #E63946;
+            font-weight: bold;
+            margin: 0 22px;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+        a.blue {
+            color: #1D3557;
+            font-weight: bold;
+            margin: 0 22px;
+            display: inline-block;
+        }
+        /* 后代选择器（必须包含） */
+        div table a {
+            color: #457B9D;
+            text-decoration: underline dotted;
+            font-style: italic;
+        }
+        /* 表格样式优化 */
+        table {
+            border-collapse: collapse;
+            margin: 22px;
+            width: calc(100% - 44px);
+            font-size: 0.95em;
+        }
+        th, td {
+            border: 1px solid #DDA0DD;
+            padding: 12px;
+            text-align: center;
+        }
+        th {
+            background-color: #FFD6E0;
+            color: #5A2E5A;
+        }
+        tr:nth-child(even) {
+            background-color: #FFF0F5;
+        }
+        /* 段落样式 */
+        p {
+            margin: 12px 22px;
+            line-height: 1.7;
+            color: #33272A;
+            font-size: 0.98em;
+        }
+        /* 底部公告区样式 */
+        .notice {
+            margin: 22px;
+            padding: 18px;
+            background-color: #FFF0F5;
+            border-left: 4px solid #FF6B9E;
+            border-radius: 0 4px 4px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <!-- ①顶部标题区 -->
+        <div>
+            <h1>轻音乐阅读夜 · Soft Music Reading</h1>
+        </div>
+
+        <!-- ②活动介绍区 -->
+        <div>
+            <h2>活动简介</h2>
+            <p>当轻柔的旋律漫过书页，文字便有了呼吸的温度。在这个远离喧嚣的夜晚，我们用钢琴的琶音、小提琴的低语与墨香交织，让阅读成为一场温柔的沉浸。不必追赶进度，不必强求理解，只需跟着节奏，让思绪随音符轻轻流淌，与文字完成一场心灵的对话。</p>
+            <p>灯光调至柔和，茶香萦绕鼻尖，每一首乐曲都为特定的文字量身定制——读散文时，有微风般的弦乐相伴；品诗歌时，钢琴的单音如星光点点；阅小说时，淡淡的背景乐为情节铺垫氛围。这里没有评判，没有催促，只有与自己、与文字、与音乐的静静相守。</p>
+            <p id="intro">重要提示：请自带心仪的书籍，提前将手机调至静音模式，共同守护这份宁静的阅读氛围。活动现场将提供降噪耳机，如需单独聆听专属曲目可联系工作人员取用。</p>
+        </div>
+
+        <!-- ③活动报名信息表格区 -->
+        <div>
+            <h3>报名成员信息表</h3>
+            <table>
+                <tr>
+                    <<th>姓名</</th>
+                    <<th>联系方式</</th>
+                    <<th>携带书籍</</th>
+                    <<th>阅读状态</</th>
+                </tr>
+                <tr>
+                    <td>林晚</td>
+                    <td>138****5678</td>
+                    <td>《瓦尔登湖》</td>
+                    <td>专注中</td>
+                </tr>
+                <tr>
+                    <td>陈沐</td>
+                    <td>135****9012</td>
+                    <td>《小王子》</td>
+                    <td>聆听中</td>
+                </tr>
+                <tr>
+                    <td>苏然</td>
+                    <td>136****3456</td>
+                    <td>《飞鸟集》</td>
+                    <td>松弛中</td>
+                </tr>
+                <tr>
+                    <td>顾晓</td>
+                    <td>139****7890</td>
+                    <td>《月亮与六便士》</td>
+                    <td>专注中</td>
+                </tr>
+                <tr>
+                    <td>温瑜</td>
+                    <td>137****2345</td>
+                    <td>《山茶文具店》</td>
+                    <td>松弛中</td>
+                </tr>
+            </table>
+        </div>
+
+        <!-- ④页面链接区 -->
+        <div>
+            <div>
+                <a href="https://hongchenwusdnu.github.io/bookstore/job4.html" class="red">查看往期轻音乐阅读瞬间</a>
+                <br>
+                <a href="job3.html" class="blue">咨询轻音乐阅读活动详情</a>
+            </div>
+        </div>
+
+        <!-- ⑤底部公告区 -->
+        <div class="notice">
+            <p>公告一：活动时间为每周五晚上19:30-21:30，地点在城市文化中心三楼「静思阅读空间」。<br>请提前10分钟到场签到，领取专属阅读伴手礼（定制书签+香薰片）。</p>
+            <p>公告二：本次活动支持自带饮品（建议携带无气味、不易洒漏的饮品），请勿携带食物入场，保持场地整洁。<br>如需更换背景音乐风格，可联系现场工作人员协调调整播放列表。</p>
+            <p>公告三：若因特殊情况无法到场，请至少提前24小时通过短信告知组织者（联系电话：138****5678），以便调整座位安排。<br>连续两次无故缺席者，将暂停下次报名资格；累计三次缺席者，需重新提交报名申请，感谢理解与配合。</p>
+        </div>
+    </div>
+</body>
+</html>
